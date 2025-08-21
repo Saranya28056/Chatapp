@@ -1,0 +1,53 @@
+# ==================
+# Node.js dependencies
+# ==================
+node_modules/
+
+# ==================
+# Environment variables
+# (contains sensitive info like DB credentials, JWT secret, etc.)
+# ==================
+.env
+
+# ==================
+# Logs
+# ==================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# ==================
+# Build / cache output
+# ==================
+dist/
+build/
+.cache/
+tmp/
+
+# ==================
+# IDE & OS files
+# ==================
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ==================
+# Database / MySQL dumps
+# ==================
+*.sql
+*.sqlite3
+*.db
+dump.rdb
+
+# ==================
+# Test coverage (if using Jest/Mocha)
+# ==================
+coverage/
